@@ -1,0 +1,2 @@
+var e=(e,t,n)=>{t in e||Object.defineProperty(e,t,{value:n,configurable:!0,writable:!0})};e(Promise,`withResolvers`,function(){let e,t;return{promise:new this((n,r)=>{e=n,t=r}),resolve:e,reject:t}}),e(ArrayBuffer.prototype,`transferToFixedLength`,function(e=this.byteLength){let t=new Uint8Array(e);return t.set(new Uint8Array(this,0,Math.min(e,this.byteLength))),t.buffer});for(let t of[Response.prototype,Blob.prototype])e(t,`bytes`,async function(){return new Uint8Array(await this.arrayBuffer())});
+//# sourceMappingURL=pdf-older-_JLHoflf.js.map
